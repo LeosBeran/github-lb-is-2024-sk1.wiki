@@ -16,8 +16,8 @@
  - `git config user.email "jmeno.prijmeni1@tul.cz"`
 
 ### Nastavení vaší identifikace pro commity na domácím počítačích
- - `git config --global user.name "Jméno Přijmení"`
- - `git config --global user.email "jmeno.prijmeni@tul.cz"`
+ - `git config --global user.name "Leoš Beran"`
+ - `git config --global user.email "leos.beran1@tul.cz"`
 
 ### Zrušení identifikace (pro všechny projekty/repa v počítači)  
  - `git config --global --unset user.name 
